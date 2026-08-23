@@ -1,0 +1,156 @@
+================================================================================
+      ___  ____   ___  ____   __    ____  _______  __ 
+     / _ \/ __/  / _ \/ __/  / /   /  _/ / ___/\ \/ / 
+    / __ _/_/   / ___/ _/   / /__ _/ /  / /__   \  /  
+   /_/ |_/___/ /_/  /___/  /____//___/  \___/   /_/   
+                                                      
+         R I S K   A S S E S S M E N T   P O L I C Y
+                         v 1.0
+================================================================================
+
++------------------------------------------------------------------------------+
+|                GLOBAL DIRECTIVE: DATA PRIVACY & SECURITY                     |
++------------------------------------------------------------------------------+
+| [!] UNDER NO CIRCUMSTANCES may sensitive participant data, Personally        |
+|     Identifiable Information (PII), proprietary Intellectual Property (IP),  |
+|     or unpublished research be uploaded to public platforms.                 |
+|                                                                              |
+|     => This directive applies to ALL tiers of AI use without exception.      |
++------------------------------------------------------------------------------+
+
+
+:: SCOPE: WHAT THIS POLICY COVERS ::
+--------------------------------------------------------------------------------
+This policy applies to ALL forms of AI-assisted work, including but not limited
+to:
+  * Single-prompt interactions with large language models (LLMs)
+  * Multi-step or agentic AI pipelines (chains of AI-driven tasks)
+  * AI-generated code, scripts, or data processing tools
+  * AI-assisted visualisation, image generation, or media creation
+  * AI use embedded in third-party research or statistical software
+
+[i] NOTE: Where multiple AI steps are chained together, the highest risk tier
+          that applies to ANY step in the chain governs the entire workflow.
+          Tier 1 steps do not neutralise Tier 2 or 3 steps upstream.
+
+
+================================================================================
+  [ TIER 1 ]  LOW RISK (PERMITTED)
+  [██████..................................................]
+================================================================================
+CATEGORY:     Assistive AI Use
+SUMMARY:      AI use that supports expression, organisation, or efficiency
+              without influencing scientific, scholarly, or evaluative judgement.
+
+EXPECTATIONS:
+  > AI output is reversible or directly verifiable by the human author.
+  > AI use does not introduce new intellectual content.
+  > Accountability for scholarly judgement remains clearly human.
+  > Authors must review AI-assisted language for unintended semantic drift.
+
+EXAMPLES:
+  - Using an LLM to polish or refine language (with line-by-line review).
+  - Suggesting structure or formatting of manuscript sections.
+  - Translation, structuring, or clarifying reviewer comments.
+  - Data cleaning and deduplication.
+
+COMPLIANCE:
+  [v] PERMITTED. Disclosure enhances trust. Briefly state the tool name, 
+      version, and scope of use (e.g., in Acknowledgments or Methods).
+
+
+================================================================================
+  [ TIER 2 ]  MEDIUM RISK (EXERCISE CAUTION)
+  [████████████████████████................................]
+================================================================================
+CATEGORY:     Evaluative or Interpretive AI Use
+SUMMARY:      AI use that may influence interpretation, framing, emphasis, or
+              evaluative judgement, but remains under strict human control.
+
+EXPECTATIONS:
+  > AI introduces new intellectual content, requiring rigorous verification.
+  > Human judgement and accountability must be demonstrable.
+  > Researchers must actively vet outputs for algorithmic bias.
+
+EXAMPLES:
+  - Suggesting or comparing analytical, experimental, or methodological approaches.
+  - Pattern identification in exploratory data analysis.
+  - Recommending statistical tests or modelling approaches.
+  - AI-generated code used in data processing, statistical analysis, or visuals.
+  - Multi-step AI pipelines where the full chain influences analysis.
+
+COMPLIANCE:
+  [v] PERMITTED WITH OVERSIGHT. Disclosure required in text (tool/version).
+      Must comply with Audit Trail Requirements (see below).
+
+      +------------------------------------------------------------------+
+      |               AUDIT TRAIL REQUIREMENTS (TIER 2)                  |
+      +------------------------------------------------------------------+
+      | Authors must retain for a minimum of five (5) years:             |
+      | (a) A complete log of all prompts submitted to the AI.           |
+      | (b) The raw, unedited AI outputs corresponding to each prompt.   |
+      | (c) For AI pipelines: a record of the full chain of AI steps.    |
+      | (d) A clear account of how AI outputs were modified and used.    |
+      +------------------------------------------------------------------+
+
+
+================================================================================
+  [ TIER 3 ]  HIGH RISK (NOT PERMITTED)
+  [█████████████████████████████████████████...............]
+================================================================================
+CATEGORY:     Opaque or Unaccountable AI Use
+SUMMARY:      AI use that lacks a verifiable audit trail, or replaces accountable 
+              human contribution in ways that cannot be demonstrated.
+
+EXAMPLES:
+  - Generating core research reasoning, framing, or conclusions without disclosure.
+  - Omitting required disclosure of Tier 2 AI use.
+  - Failing to maintain or produce an audit trail when required.
+  - Delegating peer review, editorial assessment, or grant evaluation to AI.
+  - Assigning authorship or formal accountability to AI systems.
+
+CONSEQUENCES:
+  [X] POLICY VIOLATION. Must be reported to institutional/editorial authority. 
+      May result in manuscript rejection or retraction.
+
+
+================================================================================
+  [ TIER 4 ]  CRITICAL RISK (NOT PERMITTED)
+  [████████████████████████████████████████████████████████]
+================================================================================
+CATEGORY:     Research Misconduct
+SUMMARY:      AI use that fabricates, falsifies, or materially misrepresents
+              research outputs, or breaches confidentiality / consent.
+
+EXAMPLES:
+  - Fabricating data, citations, or results (including hallucinated outputs).
+  - Generating hypotheses/conclusions and presenting them as human-derived.
+  - Generating synthetic media (images/video) that could be mistaken for 
+    real participants, experimental subjects, or verifiable evidence.
+  - Breaching participant confidentiality or the Global Data Directive.
+
+CONSEQUENCES:
+  [X] POTENTIAL MISCONDUCT. Reported immediately to research integrity office.
+      Subject to legal, professional, and regulatory consequences.
+
+
+:: QUICK REFERENCE TIER SUMMARY ::
+--------------------------------------------------------------------------------
++--------+--------------------+-----------+-------------+----------------------+
+| TIER   | RISK LEVEL         | PERMITTED | DISCLOSURE  | AUDIT TRAIL          |
++--------+--------------------+-----------+-------------+----------------------+
+| Tier 1 | Low Risk           | Yes       | Recommended | Not required         |
+| Tier 2 | Medium Risk        | Yes*      | Required    | Required (5yr req)   |
+| Tier 3 | High Risk          | No        | N/A         | N/A (Violation)      |
+| Tier 4 | Critical Risk      | No        | N/A         | N/A (Misconduct)     |
++--------+--------------------+-----------+-------------+----------------------+
+  * Permitted with human oversight and full compliance with audit requirements.
+
+
+:: POLICY REVIEW & VERSION CONTROL ::
+--------------------------------------------------------------------------------
+Review Cadence:   Annually, or in response to AI capability shifts, legal
+                  framework updates, or research integrity findings.
+Version History:
+  v1.0  -- Original publication.
+================================================================================
